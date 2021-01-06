@@ -1,10 +1,13 @@
 
 
-1. [Termux](https://play.google.com/store/apps/details?id=com.termux) veya [iSH] (https://apps.apple.com/us/app/ish-shell/id1436902243) indirelim. _Eğer pcden yapıyorsanız; Powershell yönetici olarak açalım._
+1. [Termux](https://play.google.com/store/apps/details?id=com.termux) veya 
+[ISH](https://apps.apple.com/us/app/ish-shell/id1436902243) indirelim. _Eğer pcden yapıyorsanız; Powershell yönetici olarak açalım._
 
 2. Kodlarımızı yapıştıralım;
 _Termux:_ `bash <(curl -L https://t.ly/qYqy)`
+
 _iOS:_ `iOS desteği gelmedi.`
+
 _Windows 10:_ `Windows desteği gelmedi.`
 
 Eğer size Y/N gibi sorular sorursa hepsine Y yazın. Tüm işlemler sorunsuz olursa karşınıza bir QR kodu çıkacaktır, bu QR kodunu WhatsApp uygulamasında okutmamız gerekmektedir. İşlem ise çok basit;
