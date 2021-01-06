@@ -1,6 +1,6 @@
 
 
-1. [Termux](https://play.google.com/store/apps/details?id=com.termux) veya [iSH] (https://apps.apple.com/us/app/ish-shell/id1436902243)indirelim. _Eğer pcden yapıyorsanız; Powershell yönetici olarak açalım._
+1. [Termux](https://play.google.com/store/apps/details?id=com.termux) veya [iSH] (https://apps.apple.com/us/app/ish-shell/id1436902243) indirelim. _Eğer pcden yapıyorsanız; Powershell yönetici olarak açalım._
 
 2. Kodlarımızı yapıştıralım;
 _Termux:_ `bash <(curl -L https://t.ly/qYqy)`
