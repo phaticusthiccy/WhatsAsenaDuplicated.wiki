@@ -36,5 +36,7 @@ Dyno açalım.
 
 Botunuz hazır! Komutlar hakkında bilgi almak için `.asena` yazabilirsiniz.
 ```js
-Unutmayın bot açık kaynak kodludur! Bot üzerinde yaptığımız tüm değişikliklerden siz sorumlusunuz! Bot sadece bir altyapıdır!
+Unutmayın bot açık kaynak kodludur!
+Bot üzerinde yaptığımız tüm değişikliklerden siz sorumlusunuz! 
+Bot sadece bir altyapıdır!
 ```
