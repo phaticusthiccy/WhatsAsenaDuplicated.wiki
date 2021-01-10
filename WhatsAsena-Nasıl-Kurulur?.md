@@ -22,11 +22,13 @@ QR kodunu okutalım.
 Ardından bize *ASENA;;;* ile başlayan bir uzun kod verecektir. Bu _AsenaDev_ ekibi tarafından özel olarak tasarlanmış String Session'dır. 
 Bunu kopyalayalım.
 
+4. Aşağıdaki Butona Tıklayalım.
+
 [![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/phaticusthiccy/WhatsAsenaDuplicated)
 
-4. Bu adrese gelip mor butona tıklayalım.
-Aldığınız kodu `ASENA_SESSION` bölümüne yapıştıralım. Asena Session,
-Heroku API Key ve App Name unutmayın. Güncelleme için şarttır. Bunu Asenada nasıl aldığınızı bildiğiniz için geçiyorum.
+Aldığınız kodu `ASENA_SESSION` bölümüne yapıştıralım. Bizden istenilen bölümleri dolduralım. Asena Session,
+Heroku API Key ve App Name unutmayın.
+[(API KEY Almayı Bilmiyorsanız Buraya Basın)](https://t.me/herokuapikeyscraper)
 
 5. Deploy basalım ve biraz bekleyelim.
 Dyno açalım. (Bilmiyorsan buraya bakabilirsin!)
