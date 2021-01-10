@@ -4,16 +4,19 @@
 [ISH](https://apps.apple.com/us/app/ish-shell/id1436902243) indirelim. _Eğer pcden yapıyorsanız; Powershell yönetici olarak açalım._
 
 2. Kodlarımızı yapıştıralım;
-_Termux:_ `bash <(curl -L https://t.ly/qYqy)`
+_Termux:_ `bash <(curl -L https://t.ly/K160)`
 
-_iOS:_ `iOS desteği gelmedi.`
+_iOS:_ `IOS Cihazlar QR kod almak için online yöntemi kullanabilirler.` [Online QR](https://repl.it/@phaticusthiccy/WhatsAsena-QR#index.js)
 
-_Windows 10:_ `Windows desteği gelmedi.`
+_Windows 10:_ `Invoke-Expression (New-Object System.Net.WebClient).DownloadString('https://gitlab.com/phaticusthiccy/whatsasenaduplicated-kurulum/-/raw/master/win10.ps1')`
 
 Eğer size Y/N gibi sorular sorursa hepsine Y yazın. Tüm işlemler sorunsuz olursa karşınıza bir QR kodu çıkacaktır, bu QR kodunu WhatsApp uygulamasında okutmamız gerekmektedir. İşlem ise çok basit;
 
 3. WhatsApp'ı açalım.
 Yukarıdaki üç noktaya tıklayalım.
+
+<img src=https://i.hizliresim.com/XN2aqJ.jpg"/>
+
 WhatsApp Web seçelim.
 QR kodunu okutalım.
 Ardından bize *ASENA;;;* ile başlayan bir uzun kod verecektir. Bu _AsenaDev_ ekibi tarafından özel olarak tasarlanmış String Session'dır. 
