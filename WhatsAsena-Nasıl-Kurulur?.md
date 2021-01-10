@@ -14,13 +14,15 @@ Eğer size Y/N gibi sorular sorursa hepsine Y yazın. Tüm işlemler sorunsuz ol
 
 3. WhatsApp'ı açalım.
 Yukarıdaki üç noktaya tıklayalım.
-
-<img src=https://i.hizliresim.com/XN2aqJ.jpg"/>
-
 WhatsApp Web seçelim.
+
+![Örnek](https://i.hizliresim.com/XN2aqJ.jpg)
+
 QR kodunu okutalım.
 Ardından bize *ASENA;;;* ile başlayan bir uzun kod verecektir. Bu _AsenaDev_ ekibi tarafından özel olarak tasarlanmış String Session'dır. 
 Bunu kopyalayalım.
+
+[![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/phaticusthiccy/WhatsAsenaDuplicated)
 
 4. Bu adrese gelip mor butona tıklayalım.
 Aldığınız kodu `ASENA_SESSION` bölümüne yapıştıralım. Asena Session,
