@@ -31,7 +31,10 @@ Heroku API Key ve App Name unutmayın.
 [(API KEY Almayı Bilmiyorsanız Buraya Basın)](https://t.me/herokuapikeyscraper)
 
 5. Deploy basalım ve biraz bekleyelim.
-Dyno açalım. (Bilmiyorsan buraya bakabilirsin!)
+Dyno açalım.
+[Bilmiyorsan buraya bakabilirsin!](https://t.me/herokudynoonscraper)
 
-Botunuz hazır! Komutlar hakkında bilgi almak için `.asena` yazabilirsiniz. Unutmayın bot hala betada hataları & istekler için bana Telegram üzerinden ya da Destek grubuna yazabilirsiniz.
-
+Botunuz hazır! Komutlar hakkında bilgi almak için `.asena` yazabilirsiniz.
+```js
+Unutmayın bot açık kaynak kodludur! Bot üzerinde yaptığımız tüm değişikliklerden siz sorumlusunuz! Bot sadece bir altyapıdır!
+```
