@@ -1,5 +1,5 @@
 
-## BİLGİLENDİRME
+## BİLGİLENDİRME ℹ️
 ```diff
 Botu kurmak için 2 cihaza ihtiyacınız var!
 İşlemleri, botu kuracağınız cihazdan değil;
