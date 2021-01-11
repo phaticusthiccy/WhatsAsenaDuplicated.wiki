@@ -11,11 +11,16 @@ I mean by the first device is you want to install the WhatsAsena.
 [ISH](https://apps.apple.com/us/app/ish-shell/id1436902243) _If you are using pc to setup WhatsAsena; Open the Powershell with administrator_
 
 2. Let's paste the codes;
+
 _Termux:_ `bash <(curl -L https://t.ly/K160)`
 
-_iOS:_ `IOS Devices don't support yet but they can use the online QR code scraper.` [Online QR](https://repl.it/@phaticusthiccy/WhatsAsena-QR#index.js)
+_iOS:_ 
 
-_Windows 10:_ `Invoke-Expression (New-Object System.Net.WebClient).DownloadString('https://gitlab.com/phaticusthiccy/whatsasenaduplicated-kurulum/-/raw/master/win10.ps1')`
+`IOS Devices don't support yet but they can use the online QR code scraper.` [Online QR](https://repl.it/@phaticusthiccy/WhatsAsena-QR#index.js)
+
+_Windows 10:_ 
+
+`Invoke-Expression (New-Object System.Net.WebClient).DownloadString('https://gitlab.com/phaticusthiccy/whatsasenaduplicated-kurulum/-/raw/master/win10.ps1')`
 
 If it asks you questions like Y/N, write Y to all of them. If all transactions are works perfectly, you will see a QR code. You need to scan this QR code in WhatsApp application. The process is very simple;
 
