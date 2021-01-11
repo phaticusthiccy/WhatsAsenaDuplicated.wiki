@@ -9,10 +9,7 @@ Botu kurmak için 2 cihaza ihtiyacınız var!
 Botu kuracağınız cihazdan sadece aldığınız QR kodu okutacaksınız!
 Diğer tüm işlemler ikinci cihazdan yapılacak!
 ```
-
-
-
-
+##
 
 1. Öncelikle cihazınız android ise [Termux](https://play.google.com/store/apps/details?id=com.termux) indirelim.
 
