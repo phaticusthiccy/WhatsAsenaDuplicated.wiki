@@ -1,3 +1,10 @@
+## BİLGİLENDİRME ℹ️
+```diff
+You need 2 devices to build the WhatsAsena!
+You will do the process from the second device. You will only scan QR code with the first device. I mean by the first device is you want to install the WhatsAsena.
+```
+##
+
 1. Download the [Termux](https://play.google.com/store/apps/details?id=com.termux) veya 
 [ISH](https://apps.apple.com/us/app/ish-shell/id1436902243) _If you are using pc to setup WhatsAsena; Open the Powershell with administrator_
 
