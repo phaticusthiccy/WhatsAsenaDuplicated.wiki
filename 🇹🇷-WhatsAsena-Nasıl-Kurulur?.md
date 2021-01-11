@@ -1,7 +1,21 @@
 
+## BİLGİLENDİRME
+```diff
+Botu kurmak için 2 cihaza ihtiyacınız var!
+İşlemleri, botu kuracağınız cihazdan değil;
+İkinci bir cihazdan yapacaksınız!
+```
+```css
+Botu kuracağınız cihazdan sadece aldığınız QR kodu okutacaksınız!
+Diğer tüm işlemler ikinci cihazdan yapılacak!
+```
 
-1. [Termux](https://play.google.com/store/apps/details?id=com.termux) veya 
-[ISH](https://apps.apple.com/us/app/ish-shell/id1436902243) indirelim. _Eğer pcden yapıyorsanız; Powershell yönetici olarak açalım._
+
+1. Öncelikle cihazınız android ise [Termux](https://play.google.com/store/apps/details?id=com.termux) indirelim.
+
+IOS cihazlar QR kod almak için online yöntemi kullanacaklar! Yazının devamında işlemler yazıyor..
+
+Eğer PC üzerinden yapıyorsanız, “Powershell” uygulamasını yönetici olarak açın.
 
 2. Kodlarımızı yapıştıralım;
 
