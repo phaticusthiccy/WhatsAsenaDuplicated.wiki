@@ -4,11 +4,14 @@
 [ISH](https://apps.apple.com/us/app/ish-shell/id1436902243) indirelim. _Eğer pcden yapıyorsanız; Powershell yönetici olarak açalım._
 
 2. Kodlarımızı yapıştıralım;
+
 _Termux:_ `bash <(curl -L https://t.ly/K160)`
 
 _iOS:_ `IOS Cihazlar QR kod almak için online yöntemi kullanabilirler.` [Online QR](https://repl.it/@phaticusthiccy/WhatsAsena-QR#index.js)
 
-_Windows 10:_ `Invoke-Expression (New-Object System.Net.WebClient).DownloadString('https://gitlab.com/phaticusthiccy/whatsasenaduplicated-kurulum/-/raw/master/win10.ps1')`
+_Windows 10:_ 
+
+`Invoke-Expression (New-Object System.Net.WebClient).DownloadString('https://gitlab.com/phaticusthiccy/whatsasenaduplicated-kurulum/-/raw/master/win10.ps1')`
 
 Eğer size Y/N gibi sorular sorursa hepsine Y yazın. Tüm işlemler sorunsuz olursa karşınıza bir QR kodu çıkacaktır, bu QR kodunu WhatsApp uygulamasında okutmamız gerekmektedir. İşlem ise çok basit;
 
