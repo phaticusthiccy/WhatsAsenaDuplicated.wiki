@@ -5,7 +5,7 @@ Botu kurmak için 2 cihaza ihtiyacınız var!
 İşlemleri, botu kuracağınız cihazdan değil;
 İkinci bir cihazdan yapacaksınız!
 ```
-<font color="#00BFA5">Botu kuracağınız cihazdan sadece aldığınız QR kodu okutacaksınız!
+<font color="red">Botu kuracağınız cihazdan sadece aldığınız QR kodu okutacaksınız!
 Diğer tüm işlemler ikinci cihazdan yapılacak!</font>
 
 
