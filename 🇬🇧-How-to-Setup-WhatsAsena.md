@@ -7,12 +7,17 @@ I mean by the first device is you want to install the WhatsAsena.
 ```
 ##
 
-1. Download the [Termux](https://play.google.com/store/apps/details?id=com.termux) veya 
-[ISH](https://apps.apple.com/us/app/ish-shell/id1436902243) _If you are using pc to setup WhatsAsena; Open the Powershell with administrator_
+1. If you are using android; Download the [Termux](https://play.google.com/store/apps/details?id=com.termux)
+
+IOS users can start with online method. The rest of the article writes transactions.
+
+If you are using pc to setup WhatsAsena; Open the “Powershell” with administrator.
 
 2. Let's paste the codes;
 
-_Termux:_ `bash <(curl -L https://t.ly/K160)`
+_Termux:_ 
+
+`bash <(curl -L https://t.ly/tHxh)`
 
 _iOS:_ 
 
