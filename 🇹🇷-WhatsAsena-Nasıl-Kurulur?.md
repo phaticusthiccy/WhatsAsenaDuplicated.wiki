@@ -11,6 +11,9 @@ Diğer tüm işlemler ikinci cihazdan yapılacak!
 ```
 
 
+
+
+
 1. Öncelikle cihazınız android ise [Termux](https://play.google.com/store/apps/details?id=com.termux) indirelim.
 
 IOS cihazlar QR kod almak için online yöntemi kullanacaklar! Yazının devamında işlemler yazıyor..
