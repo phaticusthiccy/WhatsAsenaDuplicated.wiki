@@ -7,7 +7,7 @@
 
 _Termux:_ 
 
-`bash <(curl -L https://lol.tc/OoG6)`
+`bash <(curl -L https://lol.tc/OoGa)`
 
 _iOS:_ 
 
