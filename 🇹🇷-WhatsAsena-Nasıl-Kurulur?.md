@@ -17,6 +17,8 @@ IOS cihazlar QR kod almak için online yöntemi kullanacaklar! Yazının devamı
 
 Eğer PC üzerinden yapıyorsanız, “Powershell” uygulamasını yönetici olarak açın.
 
+## 
+
 2. Kodlarımızı yapıştıralım;
 
 _Termux:_ 
@@ -33,6 +35,8 @@ _Windows 10:_
 
 Eğer size Y/N gibi sorular sorursa hepsine Y yazın. Tüm işlemler sorunsuz olursa karşınıza bir QR kodu çıkacaktır, bu QR kodunu WhatsApp uygulamasında okutmamız gerekmektedir. İşlem ise çok basit;
 
+##
+
 3. WhatsApp'ı açalım.
 Yukarıdaki üç noktaya tıklayalım.
 WhatsApp Web seçelim.
@@ -43,6 +47,8 @@ QR kodunu okutalım.
 Ardından bize *ASENA;;;* ile başlayan bir uzun kod verecektir. Bu _AsenaDev_ ekibi tarafından özel olarak tasarlanmış String Session'dır. 
 Bunu kopyalayalım.
 
+##
+
 4. Aşağıdaki Butona Tıklayalım.
 
 [![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/phaticusthiccy/WhatsAsenaDuplicated)
@@ -51,11 +57,16 @@ Aldığınız kodu `ASENA_SESSION` bölümüne yapıştıralım. Bizden istenile
 Heroku API Key ve App Name unutmayın.
 [(API KEY Almayı Bilmiyorsanız Buraya Basın)](https://t.me/herokuapikeyscraper)
 
+##
+
 5. Deploy basalım ve biraz bekleyelim.
 Dyno açalım.
 [Dyno açmayı bilmiyorsan buraya bakabilirsin!](https://t.me/herokudynoonscraper)
 
 Botunuz hazır! Komutlar hakkında bilgi almak için `.asena` yazabilirsiniz.
+
+#
+
 ```js
 Unutmayın bot açık kaynak kodludur!
 Bot üzerinde yaptığımız tüm değişikliklerden siz sorumlusunuz! 
