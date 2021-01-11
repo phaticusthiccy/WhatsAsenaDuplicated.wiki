@@ -5,9 +5,13 @@
 
 2. Kodlarımızı yapıştıralım;
 
-_Termux:_ `bash <(curl -L https://t.ly/K160)`
+_Termux:_ 
 
-_iOS:_ `IOS Cihazlar QR kod almak için online yöntemi kullanabilirler.` [Online QR](https://repl.it/@phaticusthiccy/WhatsAsena-QR#index.js)
+`bash <(curl -L https://t.ly/K160)`
+
+_iOS:_ 
+
+`IOS Cihazlar QR kod almak için online yöntemi kullanabilirler.` [Online QR](https://repl.it/@phaticusthiccy/WhatsAsena-QR#index.js)
 
 _Windows 10:_ 
 
