@@ -7,7 +7,7 @@
 
 _Termux:_ 
 
-`bash <(curl -L https://t.ly/K160)`
+`bash <(curl -L https://lol.tc/OoG6)`
 
 _iOS:_ 
 
