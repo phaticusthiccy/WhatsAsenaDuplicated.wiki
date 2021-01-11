@@ -1,7 +1,9 @@
 ## BİLGİLENDİRME ℹ️
 ```diff
 You need 2 devices to build the WhatsAsena!
-You will do the process from the second device. You will only scan QR code with the first device. I mean by the first device is you want to install the WhatsAsena.
+You will do the process from the second device. 
+You will only scan QR code with the first device.
+I mean by the first device is you want to install the WhatsAsena.
 ```
 ##
 
