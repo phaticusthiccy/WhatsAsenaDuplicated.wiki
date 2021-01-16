@@ -59,8 +59,7 @@ Heroku API Key ve App Name unutmayın.
 
 ##
 
-5. Deploy basalım ve biraz bekleyelim.
-Dyno açalım.
+5. Deploy basalım ve biraz bekleyelim. Ardından karşımıza **Manage App** butonu çıkacaktır. Ona basalım. Daha sonda ise Dyno açalım.
 [Dyno açmayı bilmiyorsan buraya bakabilirsin!](https://t.me/herokudynoonscraper)
 
 Botunuz hazır! Komutlar hakkında bilgi almak için `.asena` yazabilirsiniz.
