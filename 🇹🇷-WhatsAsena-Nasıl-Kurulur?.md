@@ -54,13 +54,16 @@ Bunu kopyalayalım.
 [![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/phaticusthiccy/WhatsAsenaDuplicated)
 
 Aldığınız kodu `ASENA_SESSION` bölümüne yapıştıralım. Bizden istenilen bölümleri dolduralım. Asena Session,
-Heroku API Key ve App Name unutmayın.
+Heroku API Key ve App Name unutmayın. **app name** ile **HEROKU_APP_NAME** kısmı aynı olacak! Region kısmını ise kullandığınız numaranın alan koduna göre seçin!
 [(API KEY Almayı Bilmiyorsanız Buraya Basın)](https://t.me/herokuapikeyscraper)
 
 ##
 
 5. Deploy basalım ve biraz bekleyelim. Ardından karşımıza **Manage App** butonu çıkacaktır. Ona basalım. Daha sonda ise Dyno açalım.
 [Dyno açmayı bilmiyorsan buraya bakabilirsin!](https://t.me/herokudynoonscraper)
+
+İlk kurulumda logda size hatalar verebilir. Eğer `✅ Plugin Installed` yazısını görürseniz botunuz çalışıyor demektir! Aksi takdirde yardım gurubumuza log kaydını atarak bizden yardım isteyin. 
+Yardım Grubu: [Telegram](https://t.me/asenaremaster)
 
 Botunuz hazır! Komutlar hakkında bilgi almak için `.asena` yazabilirsiniz.
 
