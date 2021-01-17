@@ -63,6 +63,7 @@ Heroku API Key ve App Name unutmayın. **app name** ile **HEROKU_APP_NAME** kıs
 [Dyno açmayı bilmiyorsan buraya bakabilirsin!](https://t.me/herokudynoonscraper)
 
 İlk kurulumda logda size hatalar verebilir. Eğer `✅ Plugin Installed` yazısını görürseniz botunuz çalışıyor demektir! Aksi takdirde yardım gurubumuza log kaydını atarak bizden yardım isteyin. 
+
 Yardım Grubu: [Telegram](https://t.me/asenaremaster)
 
 Botunuz hazır! Komutlar hakkında bilgi almak için `.asena` yazabilirsiniz.
