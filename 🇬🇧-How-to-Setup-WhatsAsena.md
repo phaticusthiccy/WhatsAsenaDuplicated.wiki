@@ -49,7 +49,7 @@ Let's paste it.
 
 [![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/phaticusthiccy/WhatsAsenaDuplicated)
 
-Let's paste the code you received into the `ASENA_SESSION` section. Let's fill in the sections requested from us. Dont leave blank Asena Session, Heroku API Key and App Name.
+Let's paste the code you received into the `ASENA_SESSION` section. Let's fill in the sections requested from us. If you using +1 number, please choose US from Region partial. Also one important thing u must know, App name and HEROKU_APP_NAME must ve same! Then dont leave blank Asena Session, Heroku API Key and App Name.
 [(If you don't know how to take Heroku API key, Click Here!)](https://t.me/herokuapikeyscraper)
 
 ##
