@@ -1,4 +1,4 @@
-## BİLGİLENDİRME ℹ️
+## INFORMATION ℹ️
 ```diff
 You need 2 devices to build the WhatsAsena!
 You will do the process from the second device. 
