@@ -49,9 +49,10 @@ Bunu kopyalayalım.
 
 ##
 
-4. Aşağıdaki Butona Tıklayalım.
+4. Aşağıdaki Butona Tıklayalım. Ve adımları takip edelim.
 
 [![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/phaticusthiccy/WhatsAsenaDuplicated)
+Deploy işlemi internet hızınıza ve kullandığınız tarayıcıya göre 3 ila 8 dakika arasında değişmektedir.
 
 Aldığınız kodu `ASENA_SESSION` bölümüne yapıştıralım. Bizden istenilen bölümleri dolduralım. Asena Session,
 Heroku API Key ve App Name unutmayın. **app name** ile **HEROKU_APP_NAME** kısmı aynı olacak! Region kısmını ise kullandığınız numaranın alan koduna göre seçin!
