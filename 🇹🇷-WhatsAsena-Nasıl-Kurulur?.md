@@ -28,7 +28,9 @@ _Termux:_
 _iOS:_ 
 
 `IOS Cihazlar QR kod almak için online yöntemi kullanabilirler.` [Online QR](https://repl.it/@phaticusthiccy/WhatsAsena-QR#index.js)
+
 `Yada şu kodları ISH üzerinde kullannilirler:
+
 apk update && apk add --update nodejs npm git python2 && git clone && https://github.com/phaticusthiccy/WhatsAsenaDuplicated && cd WhatsAsenaDuplicated && npm install && node qr.js && node bot.js`
 
 
