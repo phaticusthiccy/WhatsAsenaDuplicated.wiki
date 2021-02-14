@@ -14,6 +14,7 @@
 
 - *Daha hızlı yapmanız için herokudan değil WhatApp üzerinden anlatacağım.*
 
-5. *WhatsApp'a* girerek şunu yazın:* `.setvar REMOVE_BG_API_KEY:api_keyiniz`
+5. *WhatsApp'a girerek şunu yazın:*
+`.setvar REMOVE_BG_API_KEY:api_keyiniz`
 
 - `api keyiniz` *yazan yere kopyaladığınız API keyi yapıştırın. Tüm adımlar doğru ise rahatlıkla kullanabilirsiniz.*
