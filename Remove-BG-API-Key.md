@@ -8,4 +8,4 @@
 
 3. Ardından aşağıda gördüğünüz resimdeki adımları takip edin
 
-[![https://i.hizliresim.com/11v4kc.jpg]]
+![BG](https://i.hizliresim.com/11v4kc.jpg)
