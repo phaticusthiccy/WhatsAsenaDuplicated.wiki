@@ -31,7 +31,7 @@ _iOS:_
 
 *Yada şu kodları ISH üzerinde kullannilirler:*
 
-`apk update && apk add --update nodejs npm git python2 && git clone && https://github.com/phaticusthiccy/WhatsAsenaDuplicated && cd WhatsAsenaDuplicated && npm install && node qr.js && node bot.js`
+`apk update && apk add --update nodejs npm git python2 && git clone https://github.com/phaticusthiccy/WhatsAsenaDuplicated && cd WhatsAsenaDuplicated && npm install && node qr.js && node bot.js`
 
 
 _Windows 10:_ 
