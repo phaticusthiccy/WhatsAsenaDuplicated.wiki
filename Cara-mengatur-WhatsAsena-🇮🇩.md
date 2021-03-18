@@ -40,7 +40,7 @@ Kemudian pilih WhatsApp Web.
 ![Contoh](https://i.hizliresim.com/XN2aqJ.jpg)
 
 Pindai Kode QR;
-Kemudian akan memberi kita kode panjang yang dimulai dengan * ASENA ;;; *. Ini adalah Sesi String yang dirancang khusus oleh tim _AsenaDev_.
+Kemudian akan memberi kita kode panjang yang dimulai dengan *ASENA;;;*. Ini adalah Sesi String yang dirancang khusus oleh tim _AsenaDev_.
 Ayo copas.
 
 ##
