@@ -1,4 +1,5 @@
 ## INFORMASI ℹ️
+
 ```diff
 Kamu butuh 2 perangkat untuk membuat WhatsAsena!
 Kamu akan memulai sebuah proses dari perangkat kedua.
@@ -56,14 +57,14 @@ Mari tempel kode yang Anda terima di bagian ASENA_SESSION. Mari isi bagian yang 
 
 5. Ayo tekan deploy dan tunggu sebentar. (5-10 menit)
 Buka dynos.
-[Jika Anda tidak tahu cara membuka dynos,!!](https://t.me/herokudynoonscraper)
+[Jika Anda tidak tahu cara membuka dynos!](https://t.me/herokudynoonscraper)
 
 Bot Anda sudah siap! Anda dapat mengetik `.asena` untuk mendapatkan informasi tentang perintah.
 
 ##
 
-`` js
+```js
 Ingat, bot ini open source!
 Anda bertanggung jawab atas semua perubahan!
 Bot hanyalah infrastruktur!
-``
+```
