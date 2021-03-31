@@ -4,7 +4,7 @@
 
 ### 1) Google arama kısmını **coffeehouse ai** yazıp çıkan ilk siteye giriş yapalım.
 
-![](https://www.photobox.co.uk/my/photo/full?photo_id=503848470806)
+![](https://cdn1.bbcode0.com/uploads/2021/3/31/63217075a95f95a2f07729136d0d5744-full.jpg)
 
 ##
 
