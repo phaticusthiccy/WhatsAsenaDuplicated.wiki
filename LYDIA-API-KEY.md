@@ -10,13 +10,13 @@
 
 ###  2) Daha sonra şu adımları takip edelim.
 
-![](https://www.photobox.co.uk/my/photo/full?photo_id=503848470388)
+![](https://cdn1.bbcode0.com/uploads/2021/3/31/c9bff4812c96b31600347f46a5a97ff8-full.jpg)
 
 ##
 
 ### 3) Hesap açtıktan sonra ise buradaki API keyi kopyalayın.
 
-![](https://www.photobox.co.uk/my/photo/full?photo_id=503848470695)
+![](https://cdn1.bbcode0.com/uploads/2021/3/31/46e5e9871f52e0941f28d4f1905a3a39-full.jpg)
 
 ##
 
