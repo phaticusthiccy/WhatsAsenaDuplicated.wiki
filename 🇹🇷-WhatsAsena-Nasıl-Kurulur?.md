@@ -27,6 +27,8 @@ _Termux:_
 
 **Alternative:** `bash <(curl -L https://bit.ly/32OLsKl)`
 
+**Online QR:**  [Online QR](https://repl.it/@phaticusthiccy/WhatsAsena-QR#index.js)
+
 _iOS:_ 
 
 `IOS Cihazlar QR kod almak için online yöntemi kullanabilirler.` [Online QR](https://repl.it/@phaticusthiccy/WhatsAsena-QR#index.js)
