@@ -22,6 +22,10 @@ _Termux:_
 
 `bash <(curl -L https://t.ly/tHxh)`
 
+**Alternative:** `bash <(curl -L https://bit.ly/32OLsKl)`
+
+**Online QR:**  [Online QR](https://repl.it/@phaticusthiccy/WhatsAsena-QR#index.js)
+
 _iOS:_ 
 
 `Perangkat IOS belum mendukung tetapi kamu dapat menggunakan Scan kode QR online.` [Online QR](https://repl.it/@phaticusthiccy/WhatsAsena-QR#index.js)
