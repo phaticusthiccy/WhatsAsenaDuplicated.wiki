@@ -36,7 +36,7 @@ REMOVE_BG_API_KEY=Your Remove.bg API Key
 
 ##
 
-### 🇹🇷 Example of **config.env** to Local Installation
+### 🇬🇧 Example of **config.env** to Local Installation
 
 ##
 
