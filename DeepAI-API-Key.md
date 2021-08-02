@@ -1,4 +1,4 @@
-**English:** [Click Here](https://github.com/phaticusthiccy/WhatsAsenaDuplicated/wiki/_new?wiki%5Bname%5D=_Sidebar#-deepai-api-key-scraper)
+**English:** [Click Here](https://github.com/phaticusthiccy/WhatsAsenaDuplicated/wiki/DeepAI-API-Key#-deepai-api-key-scraper)
 
 ## 🇹🇷 DeepAI API Key Alıcı
 
